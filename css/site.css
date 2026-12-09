@@ -485,8 +485,28 @@ h1 span a:focus-visible {
   font-weight: 600;
 }
 
-.page-about a:hover h3,
-.page-about a:focus-visible h3 {
+.pub-item h3 {
+  color: var(--accent);
+}
+
+.pub-authors {
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 300;
+}
+
+.pub-authors b {
+  font-weight: 600;
+}
+
+.pub-item:has(a:hover, a:focus-visible) img {
+  transition: 0.2s ease-in-out;
+  outline: 3px solid var(--accent);
+  outline-offset: -3px;
+  transform: scale(1.02);
+}
+
+.pub-item:has(a:hover, a:focus-visible) h3 {
   color: var(--on-accent);
   background-color: var(--accent);
   transition: 0.2s ease-in-out;
