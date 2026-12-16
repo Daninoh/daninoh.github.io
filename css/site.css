@@ -475,6 +475,24 @@ h1 span a:focus-visible {
   text-align: justify;
 } */
 
+.headshot {
+  float: left;
+  width: calc(33.3333% - 15px);
+  height: auto;
+  margin: 0 30px 1rem 0;
+  border: 0.0625rem solid var(--border);
+  border-radius: 12px;
+}
+
+@media (max-width: 750px) {
+  .headshot {
+    float: none;
+    display: block;
+    width: 100%;
+    margin: 0 auto 1rem;
+  }
+}
+
 .page-about p a {
   text-decoration: none !important;
 }
@@ -485,7 +503,7 @@ h1 span a:focus-visible {
 }
 
 .introduction {
-  font-size: 2.25rem;
+  font-size: 2.5rem;
   font-weight: 600;
 }
 
