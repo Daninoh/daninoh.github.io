@@ -471,9 +471,10 @@ h1 span a:focus-visible {
   font-weight: inherit;
 }
 
-/* .about-text {
+.about-text {
+  font-size: 1rem;
   text-align: justify;
-} */
+}
 
 .headshot {
   float: left;
